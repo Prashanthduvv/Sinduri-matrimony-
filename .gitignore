@@ -1,0 +1,9 @@
+node_modules/
+AppFrontend/node_modules/
+AdminFrontend/node_modules/
+**/node_modules/
+*.log
+.env
+dist/
+build/
+.next/
